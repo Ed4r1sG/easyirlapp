@@ -83,7 +83,10 @@ Aplicación ligera y portable para Windows diseñada para proteger transmisiones
 Desarrollado por **EASY IRL**.
 
 - **Sitio web:** [easyirl.com.mx](https://easyirl.com.mx)
-- **Contacto:** contacto@easyirl.com.mx# 🛡️ Easy IRL APP Protection
+- **Contacto:** contacto@easyirl.com.mx
+
+
+# 🛡️ Easy IRL APP Protection
 
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=flat&logo=windows)
 ![Runtime](https://img.shields.io/badge/Built%20with-Node.js-339933?style=flat&logo=nodedotjs)
