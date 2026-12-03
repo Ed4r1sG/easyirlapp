@@ -1,0 +1,16 @@
+{
+  "belabox_stats_url": "https://stats.srt.belabox.net/Sqg5KVMMTif5N2r2i9S8gvZrgX5Iur",
+  "obs": {
+    "puerto": 4459,
+    "password": "2CJlRqRvK8py9Mhe"
+  },
+  "bitrate_triggers": {
+    "low": 450,
+    "offline": 400
+  },
+  "escenas": {
+    "live": "STREAMM",
+    "low": "LOW",
+    "offline": "Sinseñal"
+  }
+}
